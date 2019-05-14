@@ -1,12 +1,12 @@
 _Copied over from the Google Doc_
 
-# MAKERS FINAL PROJECT - Team DOSA
+# MAKERS FINAL PROJECT - Team SODA
 
 ## Machine Learning Group: Facial Expression Recognition
 
 *This will mainly be a learning project, as Machine Learning is an area that is quite new to us. Nevertheless, we have an “MVP” to aim for, that will serve as a demonstration of our learning.*
 
-**We are DOSA:**  
+**We are SODA:**  
 
 > David, Oliver, Soroush, Alastair
 
